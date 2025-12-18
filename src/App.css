@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+}
+
+.calendar-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendar-header button {
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day-name {
+  font-weight: bold;
+  text-align: center;
+}
+
+.empty-cell {
+  height: 100px;
+}
+
+.calendar-cell {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 5px;
+  min-height: 100px;
+  background-color: #ffffff;
+}
+
+.calendar-cell:hover {
+  background-color: #f1f5f9;
+}
+
+.today {
+  border: 2px solid #2563eb;
+  background-color: #eff6ff;
+}
+
+.date-number {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.event {
+  color: white;
+  padding: 3px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.more-events {
+  font-size: 11px;
+  color: #374151;
+}
+.month-year span {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 6px;
+  cursor: pointer;
+}
+
+.month-year span:hover {
+  text-decoration: underline;
+}
+
+.selector {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 10px auto 20px;
+  max-width: 500px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.selector div {
+  padding: 8px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.selector div:hover {
+  background-color: #e0f2fe;
+}
